@@ -4,4 +4,3 @@
 - Com isso em mente, checagens devem medir o programa e trazer uma resposta no universo de duas possibilidades: sim e não - ou está correto, ou precisa de mudanças;
 	- Para os agentes, suas checagens são melhores sendo objetivas e claras - sempre será melhor uma checagem prática, como um exemplo numérico, que um adjetivo, ou seja, estados que podem ser conferidos pela máquina;
 	- Porém, nem toda checagem pode ser numérica!
-- 

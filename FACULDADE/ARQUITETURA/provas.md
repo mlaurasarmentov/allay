@@ -8,3 +8,5 @@
 - OBS.: cada questão ia, em média, de A até C (algumas mais, outras menos). Todas abertas, precisava mostrar o cálculo organizado em algum lugar.
 
 ## Segunda prova:
+1. Questão sobre rótulo de armazenamento;
+2. Tabela de armazenamento (hit e miss);
