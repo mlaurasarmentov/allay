@@ -10,6 +10,8 @@
 	São 6 formatos de instrução e 47 instruções.
 
 2. **Tanto na arquitetura projetada em sala de aula como na descrita no livro, todas as instruções aritméticas envolvem três operandos (registradores) e possuem o mesmo formato. Na sua opinião de projetista, quais as vantagens e as desvantagens dessa decisão de projeto?**
+	Vantagens: fácil lembrança, código limpo e maior controle do programador sobre as ações da máquina.
+	Desvantagens: maior uso de registradores e independência do programador, ou seja, mais trabalho manual e mais chance de erro.
 
 3. **Porque o processador RISC V se caracteriza como uma arquitetura LOAD/STORE? Quais as vantagens e desvantagens desta característica?**
 

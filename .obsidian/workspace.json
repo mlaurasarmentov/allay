@@ -27,10 +27,10 @@
             "state": {
               "type": "surfing-view",
               "state": {
-                "url": "https://app.todoist.com/app/filter/all-2375344813"
+                "url": "https://app.todoist.com/app/upcoming"
               },
               "icon": "lucide-file",
-              "title": "All – Todoist"
+              "title": "Upcoming – Todoist"
             }
           }
         ]
