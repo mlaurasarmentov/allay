@@ -27,13 +27,14 @@
             "state": {
               "type": "surfing-view",
               "state": {
-                "url": "https://app.todoist.com/app/upcoming"
+                "url": "https://app.todoist.com/app/filter/all-2375344813"
               },
               "icon": "lucide-file",
-              "title": "Upcoming – Todoist"
+              "title": "Todoist"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -225,7 +226,7 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "06f7c39ad6e5c20f",
+  "active": "82cfecb5e9d7c070",
   "lastOpenFiles": [
     "FACULDADE/ARQUITETURA/exercícios.md",
     "FACULDADE/ARQUITETURA/provas.md",
