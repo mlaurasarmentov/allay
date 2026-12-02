@@ -25,16 +25,28 @@
             "id": "82cfecb5e9d7c070",
             "type": "leaf",
             "state": {
-              "type": "surfing-view",
+              "type": "excalidraw",
               "state": {
-                "url": "https://app.todoist.com/app/filter/all-2375344813"
+                "file": "EXCALIDRAW/MCC-POO-UML.excalidraw.md"
               },
-              "icon": "lucide-file",
-              "title": "Todoist"
+              "icon": "excalidraw-icon",
+              "title": "MCC-POO-UML.excalidraw"
+            }
+          },
+          {
+            "id": "ffb5d9ed39d62387",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "EXCALIDRAW/CálcII.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "CálcII.excalidraw"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -226,13 +238,14 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "82cfecb5e9d7c070",
+  "active": "ffb5d9ed39d62387",
   "lastOpenFiles": [
+    "EXCALIDRAW/MCC-POO-UML.excalidraw.md",
+    "EXCALIDRAW/CálcII.excalidraw.md",
     "FACULDADE/ARQUITETURA/exercícios.md",
     "FACULDADE/ARQUITETURA/provas.md",
     "TRILHA/202/verificar.md",
     "file:/home/laura/Downloads/ficha-hack-ia-brasil.md",
-    "EXCALIDRAW/MCC-POO-UML.excalidraw.md",
     "ARQUIVOS/RESUMO CISC X RISC.pdf",
     "FACULDADE/POO/interfaces e diagrama de classes.md",
     "FACULDADE/POO/conversão, entrada e saída.md",
@@ -254,7 +267,6 @@
     "Untitled 1.md",
     "FACULDADE/ARQUITETURA/eletrônica digital.md",
     "FACULDADE/PACODE/palestra de marianne.md",
-    "TRILHA/frontend.md",
     "FACULDADE/POO/belarmino.canvas",
     "TRILHA/202",
     "ARQUIVOS/RESUMO CISC X RISC 1.pdf",
