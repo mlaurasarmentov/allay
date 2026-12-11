@@ -20,8 +20,19 @@
               "icon": "lucide-file",
               "title": "infraestrutura"
             }
+          },
+          {
+            "id": "326fb647255f3820",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -213,7 +224,7 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "adf0c7a3c8e7a42a",
+  "active": "326fb647255f3820",
   "lastOpenFiles": [
     "TRILHA/infraestrutura.md",
     "FACULDADE/ARQUITETURA/exercícios.md",
