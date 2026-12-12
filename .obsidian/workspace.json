@@ -13,13 +13,26 @@
             "state": {
               "type": "surfing-view",
               "state": {
-                "url": "https://app.todoist.com/app/filter/all-2375344813"
+                "url": "https://app.todoist.com/app/inbox#task-6j935G75Q4x5m4qc"
               },
               "icon": "lucide-file",
-              "title": "Surfing"
+              "title": "Inbox · Todoist"
+            }
+          },
+          {
+            "id": "3d7f0c736303ca9c",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "EXCALIDRAW/MCC-POO-UML.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "MCC-POO-UML.excalidraw"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -211,7 +224,7 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "313d059b3ad539b5",
+  "active": "3d7f0c736303ca9c",
   "lastOpenFiles": [
     "TRILHA/infraestrutura.md",
     "FACULDADE/ARQUITETURA/exercícios.md",
