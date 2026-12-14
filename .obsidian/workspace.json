@@ -16,7 +16,7 @@
                 "url": "https://app.todoist.com/app/inbox#task-6j935G75Q4x5m4qc"
               },
               "icon": "lucide-file",
-              "title": "Inbox · Todoist"
+              "title": "Todoist"
             }
           },
           {
@@ -30,9 +30,19 @@
               "icon": "excalidraw-icon",
               "title": "MCC-POO-UML.excalidraw"
             }
+          },
+          {
+            "id": "6681a5234aa50c1b",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -224,7 +234,7 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "3d7f0c736303ca9c",
+  "active": "6681a5234aa50c1b",
   "lastOpenFiles": [
     "EXCALIDRAW/MCC-POO-UML.excalidraw.md",
     "TRILHA/infraestrutura.md",
