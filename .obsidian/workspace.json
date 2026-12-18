@@ -35,10 +35,14 @@
             "id": "6681a5234aa50c1b",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "TRILHA/pitch.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "pitch"
             }
           }
         ],
@@ -104,8 +108,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 243.4564552307129,
-    "collapsed": true
+    "width": 243.4564552307129
   },
   "right": {
     "id": "94d6c987a4a10c10",
@@ -238,6 +241,7 @@
   },
   "active": "6681a5234aa50c1b",
   "lastOpenFiles": [
+    "TRILHA/pitch.md",
     "EXCALIDRAW/MCC-POO-UML.excalidraw.md",
     "TRILHA/infraestrutura.md",
     "FACULDADE/ARQUITETURA/exercícios.md",
@@ -264,7 +268,6 @@
     "FACULDADE/ARQUITETURA/gerenciamento de memória.md",
     "FACULDADE/ARQUITETURA/processamento paralelo.md",
     "Untitled 1.md",
-    "FACULDADE/ARQUITETURA/eletrônica digital.md",
     "FACULDADE/POO/belarmino.canvas",
     "TRILHA/202",
     "ARQUIVOS/RESUMO CISC X RISC 1.pdf",
